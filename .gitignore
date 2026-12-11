@@ -1,0 +1,11 @@
+# Gizli API anahtarı (asla yüklenmez)
+.env
+
+__pycache__/
+*.pyc
+.venv/
+~$*.xlsx
+
+# Geçici test çıktıları
+sonuclar/sahte/
+sonuclar/deneme/
