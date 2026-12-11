@@ -148,15 +148,8 @@ Hangi modeli kullanırsanız kullanın:
 - **Fark testi:** Eşleştirilmiş permütasyon testi; üç karşılaştırma yapıldığı için Holm düzeltmesi uygulandı.
 - **Ezber hatası:** Değiştirilmiş bilmecelerde modelin ünlü versiyonun cevabını verme oranı. Aslı ile değiştirilmiş hali arasındaki puan farkına bakmadım, çünkü değiştirilmiş soru bazen daha kolay olabiliyor.
 
-Bütün sorular, cevaplar ve kod GitHub'da: *[bağlantı eklenecek]*
+Bütün sorular, cevaplar ve kod GitHub'da: https://github.com/selinpire/turkish-llm-evaluation
 
 ---
 
-<!--
-YAYINDAN ÖNCE KONTROL (bu bölümü sil):
-- GitHub bağlantısını ekle (repo önce gizli, yazı çıkınca açık).
-- "Türkiye'nin 82. ili" sorusu: yayın tarihinde Türkiye'de hâlâ 81 il olduğunu kontrol et.
-- Soruların nasıl hazırlandığını (yapay zekâ yardımı, elle kontrol) kendi cümlelerinle ekle.
-- Model adlarını ve sürümlerini OpenRouter'daki adlarıyla bir kez daha karşılaştır.
-- Medium görselleri yerel yoldan okumaz: grafikler/ klasöründeki PNG'leri yazıya elle yükle.
--->
+
