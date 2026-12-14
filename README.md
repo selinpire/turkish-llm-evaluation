@@ -46,3 +46,30 @@ python grafikler.py                # Yazı grafikleri (grafikler/*.png)
 ```
 
 Sonuçlar `sonuclar/` klasörüne yazılır. Yarıda kalan test aynı komutla devam eder; bir çalıştırmada en fazla 5 dolar harcanır (`--max-maliyet` ile değişir).
+
+## Docker ile çalıştırma
+
+Python kurmadan çalıştırmak için. İmajda kod, soru seti ve hazır sonuçlar var; API anahtarı imaja girmez.
+
+```bash
+docker build -t turkish-llm-eval .
+```
+
+API anahtarı gerektirmeyen komutlar:
+
+```bash
+docker run --rm turkish-llm-eval                          # Komutların listesi
+docker run --rm turkish-llm-eval run_eval.py --sahte      # Ücretsiz deneme
+docker run --rm -v "$(pwd)/grafikler:/app/grafikler" turkish-llm-eval grafikler.py
+```
+
+Testi kendin çalıştırmak için `.env` dosyasını hazırla (değeri tırnak içine alma) ve sonuçlar bilgisayarına yazılsın diye `sonuclar` klasörünü bağla:
+
+```bash
+docker run --rm --env-file .env -v "$(pwd)/sonuclar:/app/sonuclar" turkish-llm-eval run_eval.py --deneme
+docker run --rm --env-file .env -v "$(pwd)/sonuclar:/app/sonuclar" turkish-llm-eval run_eval.py --tam
+```
+
+Windows PowerShell'de `$(pwd)` yerine `${PWD}` yaz.
+
+Bağladığın klasörde repodaki hazır sonuçlar varsa `--tam` soruları yeniden sormaz, yalnızca eksikleri tamamlar ve raporu yeniler. Testi sıfırdan yapmak için boş bir klasör bağla, örneğin `-v "$(pwd)/yeni_sonuclar:/app/sonuclar"`.

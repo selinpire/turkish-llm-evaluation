@@ -1,0 +1,15 @@
+# Gizli API anahtarı imaja asla girmez
+.env
+
+.git
+.claude
+__pycache__/
+*.pyc
+.venv/
+~$*.xlsx
+
+# Yazı ve üretilen çıktılar imaja gerekmez
+yazi/
+grafikler/
+sonuclar/sahte/
+sonuclar/deneme/
